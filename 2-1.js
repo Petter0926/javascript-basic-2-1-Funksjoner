@@ -23,105 +23,15 @@ funksjonen)
 
 // Skriv koden for oppgave 1 her
 
-/******************************************************************************
-2.
+function oddEllerPar(tall) {
+  // Oppretter functionen oddEllerPar.
+  if (tall % 2 === 0) {
+    // Setter en if conditional som deler angitt tall med 2, for å sjekke om det kan deles.
+    return `Tallet ${tall} er partall!`;
+  }
+  return `Tallet ${tall} er oddetall!`; // return svarer om tallet er partall eller oddetall.
+}
 
-Lag følgende funksjon:
+console.log(oddEllerPar(8)); // Console.log lar oss vite om funksjonen fungerer og desto hva type tall du har angitt.
 
-Funksjonen skal ta inn en string som parameter og returnere stringen
-i STORE BOKSTAVER med et utropstegn på slutten.
-
-Eksempel: "Dette er kult" skal returnere "DETTE ER KULT!"
-
-******************************************************************************/
-
-// Skriv koden for oppgave 2 her
-
-/******************************************************************************
-3.
-
-Lag følgende funksjon:
-
-Funksjonen skal ta inn 2 parametere:
-
- - Et navn (string)
- - En time på døgnet (nummer)
-
-Funksjonen skal returnere:
-"Ugyldig tid" hvis timeverdien er mindre enn 0.
-"God natt (mottatt navn)" hvis timeverdien er mellom 0 og 5.
-"God morgen (mottatt navn)" hvis timeverdien er mellom 6 og 11.
-"God dag (mottatt navn)" hvis timeverdien er mellom 12 og 17.
-"God kveld (mottatt navn)" hvis timeverdien er mellom 18 og 23.
-"Ugyldig tid" hvis timeverdien er større enn 23.
-
-Hvis ingen timeverdi mottas, skal funksjonen returnere en feilmelding.
-
-******************************************************************************/
-
-// Skriv koden for oppgave 3 her
-
-/******************************************************************************
-4.
-
-Lag følgende funksjon:
-
-Funksjonen skal ta inn en array som parameter og returnere arrayen
-med første og siste indeks fjernet.
-
-Eksempel 1: ["Rød", "Grønn", "Blå", "Gul"] skal returnere ["Grønn", "Blå"].
-
-Eksempel 2: ["En", "To", "Tre", "Fire", "Fem", "Seks"] skal returnere
-["To", "Tre", "Fire", "Fem"].
-
-******************************************************************************/
-
-// Skriv koden for oppgave 4 her
-
-/******************************************************************************
-5.
-
-Lag følgende funksjon:
-
-Funksjonen skal ta inn en string som parameter.
-
-Bruk stringmetoder på stringen for å gjøre følgende:
- - Erstatt ordet "vanskelig" med "gøy".
- - Fjern mellomrom fra starten og slutten av stringen.
-
-Returner deretter den oppdaterte stringen.
-
-Eksempel 1: "  Javascript er vanskelig   " skal returnere "Javascript er gøy".
-Eksempel 2: " Det er vanskelig å bruke metoder " skal returnere "Det er gøy å bruke metoder".
-Eksempel 3: "   vanskelig        " skal returnere "gøy".
-
-******************************************************************************/
-
-// Skriv koden for oppgave 5 her
-
-/******************************************************************************
-6.
-
-Fullfør følgende steg for å manipulere "items"-arrayet. Hvert steg skal
-fullføres ved å bruke passende array-metoder.
-
-*******************************************************************************/
-
-const items = ["Bok", "Penn", "Notatbok", "Viskelær", "Blyant", "Markør"];
-
-/*******************************************************************************
-Steg 1: Fjern det første elementet ("Bok") fra arrayen ved hjelp av riktig metode.
-
-Steg 2: Finn og erstatt "Viskelær" med "Linjal" i arrayen.
-
-Steg 3: Bruk splice-metoden til å fjerne både "Penn" og "Notatbok", og legg til "Markeringspenn" i deres plass.
-
-Steg 4: Kombiner alle elementene i arrayen til en enkelt string ved å bruke " | " som separator.
-
-Ekstra utfordring: Lag et nytt array som kun inkluderer elementer som inneholder bokstaven "e".
-
-******************************************************************************/
-
-// Skriv koden for oppgave 6 her
-
-/*****************************************************************************/
+/******************************************************************************/
